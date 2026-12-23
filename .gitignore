@@ -1,0 +1,7 @@
+# Holds your private API key
+.env
+
+# Jupyter and Python leftovers
+.ipynb_checkpoints/
+__pycache__/
+.venv/
