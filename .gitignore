@@ -1,5 +1,8 @@
-# Holds your private API key
+# Private API keys: ignore .env and any variant such as .env.local,
+# but keep the placeholder template.
 .env
+.env.*
+!.env.example
 
 # Jupyter and Python leftovers
 .ipynb_checkpoints/
