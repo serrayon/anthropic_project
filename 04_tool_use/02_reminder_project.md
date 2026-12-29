@@ -31,6 +31,6 @@ You don't write those steps in your code. Claude works out which tool it needs n
 
 ## The principle
 
-When Claude can't do something reliably, give it a tool instead of trying to fix it with more instructions in the prompt. No wording can tell Claude the current time, but one line of Python can.
+When Claude can't do something reliably, give it a tool instead of trying to fix it with more instructions in the prompt. Telling Claude to "be careful with dates" doesn't make its date math reliable, but a few lines of Python do.
 
 The next lessons build the tools one at a time, starting with the simplest: getting the current date and time.
